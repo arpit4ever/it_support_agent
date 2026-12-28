@@ -1,0 +1,5 @@
+# Python requirements for the IT Support Agent project
+python-dotenv
+
+# langchain
+langchain-openai
